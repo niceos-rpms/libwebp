@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://webmproject.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause WITH AdditionRef-WebM-patent-license"
+          }
+        }
+      ],
+      "name": "libwebp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libwebp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2edc12a146510368b893a470f7f3c6fca3c69e6323a9de1a1178ca3e38de416b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3f4f5fcf23cf9fa0747d1c7455efab8fa7b0a2491e83ed213b039cbb703e56ed"
+        }
+      ],
+      "purl": "pkg:rpm/libwebp@1.6.0-1",
+      "type": "library",
+      "version": "1.6.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564"
+        }
+      ],
+      "name": "libwebp-1.6.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libwebp-1.6.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "813ed87a9f4b78f29818cda45ca9d9c5f3a889cd94e4a1b2b0d2961723cf2129"
+        }
+      ],
+      "name": "libwebp_jni_example.java",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp_jni_example.java"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libwebp_jni_example.java"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "239ad5374e5b7a2871079bc91267d818309d8ef513797b54f2d4a94105f1482d"
+        }
+      ],
+      "name": "libwebp-mingw-libsuffix.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-mingw-libsuffix.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libwebp-mingw-libsuffix.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd2f9db6b10aad1795a4d37792c1c76349c12678cea3b0f5076b619d23c27da2"
+        }
+      ],
+      "name": "libwebp-cmakedir.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-cmakedir.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libwebp-cmakedir.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "87822a05e53ac9a66e7a9d13789081e04529975469d839e1875fb56051fa6244"
+        }
+      ],
+      "name": "libwebp-rpath.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-rpath.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libwebp-rpath.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://webmproject.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause WITH AdditionRef-WebM-patent-license"
+          }
+        }
+      ],
+      "name": "libwebp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libwebp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2edc12a146510368b893a470f7f3c6fca3c69e6323a9de1a1178ca3e38de416b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3f4f5fcf23cf9fa0747d1c7455efab8fa7b0a2491e83ed213b039cbb703e56ed"
+        }
+      ],
+      "purl": "pkg:rpm/libwebp@1.6.0-1",
+      "type": "library",
+      "version": "1.6.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

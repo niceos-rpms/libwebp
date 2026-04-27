@@ -1,0 +1,151 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libwebp:libwebp:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc",
+      "giflib-devel",
+      "libjpeg-devel",
+      "libpng-devel"
+    ],
+    "Requires": [
+      "libwebp(x86-64) = 1.6.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libwebp@1.6.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3f4f5fcf23cf9fa0747d1c7455efab8fa7b0a2491e83ed213b039cbb703e56ed",
+  "metadata_format": 2,
+  "package_dir": "libwebp",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libwebp.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libwebp-1.6.0.tar.gz",
+        "gost12": "543907ddcbe5a8155631099d5031f16a039b25f0159607503d9ec4ef21d7c7d6",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libwebp-1.6.0.tar.gz",
+        "remote_url": "http://downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+        "sha256": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564",
+        "size": 4296070,
+        "token": "http://downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+        "wanted": "libwebp-1.6.0.tar.gz"
+      },
+      {
+        "dst_name": "libwebp_jni_example.java",
+        "gost12": "03844e52b8f6946bde71f4acba2b4a07dbeef1c8f6afc9c8026ab52cd0ef2388",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "libwebp_jni_example.java",
+        "remote_url": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp_jni_example.java",
+        "sha256": "813ed87a9f4b78f29818cda45ca9d9c5f3a889cd94e4a1b2b0d2961723cf2129",
+        "size": 764,
+        "token": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp_jni_example.java",
+        "wanted": "libwebp_jni_example.java"
+      },
+      {
+        "dst_name": "libwebp-mingw-libsuffix.patch",
+        "gost12": "d4974fb11a10459db5ed93be96e2c4fc7d679130b283094ee65e4dc4ed4e7e55",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "libwebp-mingw-libsuffix.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-mingw-libsuffix.patch",
+        "sha256": "239ad5374e5b7a2871079bc91267d818309d8ef513797b54f2d4a94105f1482d",
+        "size": 660,
+        "token": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-mingw-libsuffix.patch",
+        "wanted": "libwebp-mingw-libsuffix.patch"
+      },
+      {
+        "dst_name": "libwebp-cmakedir.patch",
+        "gost12": "334685aa229e5295f4d6a76c209e42a182fd0ddc0e75a9916fa979ec864b918d",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "libwebp-cmakedir.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-cmakedir.patch",
+        "sha256": "fd2f9db6b10aad1795a4d37792c1c76349c12678cea3b0f5076b619d23c27da2",
+        "size": 670,
+        "token": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-cmakedir.patch",
+        "wanted": "libwebp-cmakedir.patch"
+      },
+      {
+        "dst_name": "libwebp-rpath.patch",
+        "gost12": "83030a72bba351d2dc22bc76c3cbb65799e4fb61773a2cfe209eac90c9fdc6b9",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "libwebp-rpath.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-rpath.patch",
+        "sha256": "87822a05e53ac9a66e7a9d13789081e04529975469d839e1875fb56051fa6244",
+        "size": 926,
+        "token": "https://src.fedoraproject.org/rpms/libwebp/raw/rawhide/f/libwebp-rpath.patch",
+        "wanted": "libwebp-rpath.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 2,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.6.0-1",
+    "gost12": "4f2d789b923266da670e2bf1192057c1e11c82b29c44e8c21fdb746b534139a8",
+    "license": "BSD-3-Clause WITH AdditionRef-WebM-patent-license",
+    "name_tag": "libwebp",
+    "preprocessed_sha256": "29f74d0ff1b2fac2e37e36c6b7a005bf54c1b240698f93b7e5aa1350a1b7e625",
+    "release": "1",
+    "sha256": "2edc12a146510368b893a470f7f3c6fca3c69e6323a9de1a1178ca3e38de416b",
+    "summary": "Library and tools for the WebP graphics format",
+    "url": "http://webmproject.org/",
+    "version": "1.6.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.webmproject.org",
+      "src.fedoraproject.org",
+      "webmproject.org"
+    ]
+  }
+}

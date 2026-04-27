@@ -1,0 +1,67 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libwebp",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.6.0-1",
+        "old": "1.6.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libwebp",
+        "old": "libwebp"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.6.0",
+        "old": "1.6.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 5,
+      "old_total": 5,
+      "removed": [],
+      "unchanged": [
+        "libwebp-1.6.0.tar.gz",
+        "libwebp-cmakedir.patch",
+        "libwebp-mingw-libsuffix.patch",
+        "libwebp-rpath.patch",
+        "libwebp_jni_example.java"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "2edc12a146510368b893a470f7f3c6fca3c69e6323a9de1a1178ca3e38de416b",
+      "exists_in_core": true,
+      "new_sha256": "2edc12a146510368b893a470f7f3c6fca3c69e6323a9de1a1178ca3e38de416b",
+      "old_lock_sha256": "2edc12a146510368b893a470f7f3c6fca3c69e6323a9de1a1178ca3e38de416b"
+    },
+    "spec_file": "libwebp.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libwebp",
+  "run_id": "20260427T175349Z"
+}
